@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Single/InterfaceProxyDemo.csproj" />
+  <Project Path="Composite/CompositeInterfaceProxyDemo.csproj" />
+</Solution>
